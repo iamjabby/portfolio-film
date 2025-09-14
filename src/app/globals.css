@@ -1,22 +1,31 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #8E3338;
+  --foreground: #000000;
+
+  --ink: #000000;
+  --mint: #CFFFE2;
+  --teal: #A2D5C6;
+  --paper: #F6F6F6;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+
+  --color-ink: var(--ink);
+  --color-mint: var(--mint);
+  --color-teal: var(--teal);
+  --color-paper: var(--paper);
+
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }/* วิ่งลูปด้วยการทำแทร็กยาว 2 เท่า */
 }
 
 body {
