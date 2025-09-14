@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F6F6F6;
+  --background: #8E3338;
   --foreground: #000000;
 
   --ink: #000000;
@@ -21,6 +21,11 @@
 
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }/* วิ่งลูปด้วยการทำแทร็กยาว 2 เท่า */
 }
 
 body {
